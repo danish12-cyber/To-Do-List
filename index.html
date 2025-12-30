@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <h1>My To-Do List</h1>
+    <div class="container">
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Add a new task...">
+            <input type="datetime-local" id="dueDateInput">
+            <button id="addButton"><i class="fas fa-plus-circle"></i> Add Task</button>
+            <button id="sortButton"><i class="fas fa-sort-alpha-down"></i> Sort A-Z</button>
+        </div>
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
